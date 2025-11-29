@@ -1,0 +1,4 @@
+.vscode
+.venv
+.claude
+__pycache__/
